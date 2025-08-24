@@ -60,10 +60,7 @@ An exception is an unwanted or unexpected event that disrupts the normal flow of
 
 ---
 
-## Exception Hierarchy (Text Form)
 
-
----
 
 ## Exception Hierarchy (Diagram Form)
 
